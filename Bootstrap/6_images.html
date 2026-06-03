@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Images</title>
+    <link rel="shortcut icon" type="image/jpg" href="images/icon.jpg">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous">    <style>
+        /* img{
+            width: 50%;
+            height: 45%;
+            padding-right: 20px;
+        } */
+    </style>
+</head>
+<body>
+    
+    <div class="container-fluid">
+        <h1 align="center" style="padding: 20px; margin: 20px;">Images in Bootstrap</h1>
+        <h3>Image Shaping and Styling :</h3><img src="images/pic1.jpg" alt="girl pic" class="rounded img-fluid">.rounded: This class adds rounded corners to an image. <br>
+        
+        <!-- rounded-circle class gives perfect circle for sqaure shaped image and oval shape for rectangle shaped image (initial image shape) -->
+        <img src="images/pic2.jpg"  style="height: 360px;" alt="kid pic" class="rounded-circle">.rounded-circle: This class shapes the image into a perfect circle. <br>
+
+        <img src="images/pic3.jpg" alt="doctor pic" class="img-thumbnail">.img-thumbnail: This class gives an image a rounded, 1px border, creating a "thumbnail" appearance.
+        <hr>
+        <h3>Image Alignment : </h3>
+        <p>Bootstrap's float utility classes (e.g., .float-start, .float-end) can be used to align images to the left or right.</p>
+        <!-- float to arrange in a row form  -->
+        <img src="images/bg_image_1.jpg"  style="height: 360px;" alt="bg 1" class="float-start">
+        <img src="images/bg_white.webp" style="height: 360px;"  alt="bg 2" class="float-end"><br>
+        <p style="padding-top: 350px; padding-left: 0px;">For block-level images, the .mx-auto margin utility class combined with .d-block can center the image horizontally.</p>
+        <img src="images/icon.jpg" alt="icon pic"  style="height: 360px;" class="mx-auto d-block"><br>
+        <!-- m  means margin ; x means left and right ; auto means automatically arrange top and bottom ; d-block is not necessary   -->
+
+        <hr>
+        <h3>Responsive Images :
+</h3>
+        <p>.img-fluid: This class makes an image responsive, ensuring it scales within its parent container without exceeding its maximum width. It applies max-width: 100%; and height: auto; to the image, allowing it to adjust dynamically to different screen sizes.</p>
+        <img src="images/pic1.jpg" alt="girl pic" class="img-fluid">  <!-- important class for image -->  
+        
+
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4" crossorigin="anonymous"></script>
+</body>
+</html>

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Position</title>
+    <link rel="shortcut icon" type="image/jpg" href="images/icon.jpg">
+    <style type="text/css">
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 0;
+            padding : 0;
+            height : 1500px;    /* To enable scrolling */
+            
+        }
+
+        h2{
+            background: #007bff;
+            color : white;
+            text-align: center;
+            padding: 10px;
+            margin: 0;
+        }
+
+        .container{
+            margin: 40px;
+            border: 2px solid #333;
+            padding : 20px;
+            background-color: yellow;
+            position: relative;     /* Parent for absolute child */
+            height: 200px;
+        }
+
+        .box{
+            width: 100px;
+            height: 100px;
+            color: white;
+            text-align: center;
+            line-height: 100px;
+            font-weight: bold;
+            border-radius: 8px;
+        }
+
+        .static{
+            background: gray;
+            position: static;        /* Default position is static */
+           
+        }
+
+        .relative{
+            background: orange;
+            position: relative;
+            top : 50px;
+            left: 20px;
+        }
+
+        .absolute{
+            background: crimson;
+            position: absolute;
+            top: 90px;
+            right: 90%;
+        }
+
+        .fixed{
+            background: green;
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+        }
+
+        .sticky{
+            background: purple;
+            position: sticky;
+            top: 0;
+        }
+    </style>
+</head>
+<body>
+    <h2 class="sticky">Sticky Header (Position : Sticky)</h2>
+    <div class="container">
+        <div class="box static">Static</div>
+        <div class="box relative">Realtive</div>
+        <div class="box absolute">Absolute</div>
+
+    </div>
+
+    <p style="margin: 40px;">Scroll down the page to see how <b>fixed</b> and <b>sticky</b> elements behave!</p>
+
+    <div class="box fixed">
+        Fixed
+    </div>
+
+</body>
+</html>

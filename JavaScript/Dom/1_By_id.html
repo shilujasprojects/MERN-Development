@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ID </title>
+
+</head>
+<body>
+    <h3>Key DOM Methods for IDs in JavaScript</h3>
+    <p>The primary method to interact with an element using its id is <b>document.getElementById()</b>. </p>
+    <p id="intro">Finding Html elements by Id</p>
+    <p>DOM element id is a property used to uniquely identify an element within an HTML document.</p>
+    <p id="demo"></p>
+    
+    <script>
+        
+        const element = document.getElementById("intro");
+
+        document.getElementById("demo").innerHTML = "<br><br>The text from the intro paragraph is : "+element.innerHTML;
+
+    </script>
+
+</body>
+</html>

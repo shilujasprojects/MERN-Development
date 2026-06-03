@@ -1,0 +1,44 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  scroll-behavior: smooth;
+  background-color: #f4f4f4;
+}
+
+.header {
+  background-color: #17a2b8;
+  color: white;
+  padding: 20px;
+  text-align: center;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.section {
+  height: 100vh; /* full screen height */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.3rem;
+  padding: 40px;
+  color: white;
+}
+
+.home {
+  background: #ed2f3c;
+}
+.products {
+  background: #fc2afc;
+}
+.about {
+  background: #ffc107;
+  /* color: black; */
+}
+.services {
+  background: #0d6efd;
+}
+.contact {
+  background: #6f42c1;
+}

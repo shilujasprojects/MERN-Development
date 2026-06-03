@@ -1,0 +1,15 @@
+Firebase Setup:
+
+Step 1 : Open firebase website https://firebase.google.com/?utm_source=google&utm_medium=cpc&utm_campaign=Cloud-SS-DR-Firebase-FY26-global-gsem-1713590&utm_content=text-ad&utm_term=KW_firebase&gclsrc=aw.ds&gad_source=1&gad_campaignid=23417478209&gbraid=0AAAAADpUDOjFQAgY1Ox3iP9E7nnOmukvx&gclid=CjwKCAiAwNDMBhBfEiwAd7ti1F8u81V0C_N1ehXLtPzP3J81FD6p3TJxXXagX27v61VMtTmAdvHk-RoCFdYQAvD_BwE
+
+Step 2: Go to console section in Navbar
+
+Step 3: Create a new firebase project 
+
+Step 4: Project overview section in Menu Bar  -> Product Categories -> Build -> Authentication -> Get Started -> Sign In method (tab) -> email/password : enable - save  
+
+Step 5 : Input username and password in the form page 
+
+Step 6 : Check that Sign-In updation in Users tab (from Build -> Authentication )
+
+Step 7 : Simply check Project overview section in Menu Bar  -> Product Categories -> Analytics -> Dashboard

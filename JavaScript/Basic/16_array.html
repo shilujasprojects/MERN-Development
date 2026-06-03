@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Array</title>
+</head>
+<body>
+    <script type="text/javascript">
+
+        var letters =['a','b','c','d'];
+        document.write("<br><br>Array of characters are : "+letters);
+
+        document.write("<br><br>Second Index letter from array : "+letters[2]);
+
+        //replacing character from index of array
+        letters[0] = 'e';
+        document.write("<br><br>Replacemnet of zeroth index character from the array list : "+letters);
+
+        //Array list length
+        var len = letters.length;
+        document.write("<br><br>Length of characters from the array list : "+len);
+
+        //Print all characters using for loop
+        document.write("<br><br>Print all characters from the array list : <br>")
+        for(var i=0; i<len; i++){
+            document.write(letters[i]+"<br>");
+        }
+
+        //Add up new character into array list
+        letters[4] = 'f';
+        document.write("<br><br>Newly added character into the array list : "+letters);
+
+        //Pop out or delete a character from the array list
+        letters.pop();
+        document.write("<br><br>Pop out the last element or character from the array list : "+letters);
+
+        //Push up or add up character into the array list - recheck
+        // letters.push(m,n);
+        // document.write("<br><br>Push up into the array list : "+letters);
+
+
+
+
+    </script>
+    
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Container</title>
+    <link rel="shortcut icon" type="image/jpg" href="images/icon.jpg">
+  
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <style type="text/css">
+        .new{
+            background-color: beige;
+            color: crimson;
+        }
+
+        .old{
+            background-color: rgb(115, 232, 181);
+            color: whitesmoke;
+        }
+
+
+    </style>
+</head>
+<body>
+    <h1 align="center" style="margin: 20px; padding: 20px;">Container class in Bootstrap</h1>
+    <div class="container new">
+    <h2>
+        .container class
+    </h2>
+    <p>
+        This class provides a responsive, fixed-width container. Its <mark>max-width</mark> changes at predefined breakpoints (e.g., small, medium, large, extra-large screen sizes) to ensure content remains within a readable width and is centered on the page.
+    </p>
+    </div>
+    <div class="container-fluid ">
+        <h2>.container-fluid class</h2>
+        <p> This class creates a full-width container that spans the entire width of the viewport, regardless of screen size. It's useful for layouts where you want content to extend across the full available space.</p>
+    </div>
+
+    <!-- Additional subclass of conatiner -->
+
+    <div class="container-md old">
+        <h2>.container-{breakpoint}:</h2>
+        <p> These classes provide responsive containers that are 100% wide until a specified breakpoint, after which they adopt a fixed <mark>max-width</mark>. For example, <mark>.container-md</mark> will be full-width on extra-small and small screens, but will have a fixed width on medium screens and larger.</p>
+    </div><br><br>
+
+    <div>
+        <h3>Key functions of Bootstrap containers:</h3>
+        <ul>
+            <li>Containment: They define the boundaries for your content and other grid elements (rows and columns).</li>
+            <li>Padding: They add default padding to the content within them, ensuring visual spacing.</li>
+            <li>Alignment: The <mark>.container</mark> class centers its content by applying appropriate margins.</li>
+            <li>Responsiveness: They adapt their width based on screen size, providing a consistent layout across different devices.</li>
+        </ul>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script> 
+</body>
+</html>

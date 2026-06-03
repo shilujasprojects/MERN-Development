@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Confirm Box</title>
+</head>
+<body>
+
+    <script type="text/javascript">
+
+        function msg(){
+            var con = confirm("Are u sure to delete the record ?");    // confirm method - used for confirm box : true or false method
+
+            if(con ==true){
+                alert("Deleted the record successfully..");       // true method - ok button selected 
+            }
+            else{
+                alert("Cancelled the record deletion process");   // false method - cancel button selected 
+            }
+        }
+
+    </script>
+    
+    <input type="submit" value="Delete Record" onclick="msg()">
+
+</body>
+</html>

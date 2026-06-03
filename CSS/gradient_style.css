@@ -1,0 +1,28 @@
+.bg_gradient_linear{
+    width: 300px;
+    height: 300px;
+    border-radius: 50px;
+    background: #22C1C3;
+    background: linear-gradient(0deg, rgba(34, 193, 195, 1) 0%, rgba(253, 204, 45, 1) 86%);
+}
+
+.bg_gradient_linear p{
+    text-align: center;
+    padding: 100px;
+    font-size: large;
+}
+
+.bg_gradient_radial{
+    width: 300px;
+    height: 300px;
+    border-radius: 50px;
+    background: #3F5EFB;
+    background: radial-gradient(circle, rgba(63, 94, 251, 1) 13%, rgba(252, 70, 107, 1) 73%);
+}
+
+.bg_gradient_radial p{
+    text-align: center;
+    padding: 100px;
+    font-size: large;
+}
+

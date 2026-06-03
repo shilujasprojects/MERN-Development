@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Table</title>
+    <link rel="shortcut icon" type="image/jpg" href="images/icon.jpg">
+    <style type="text/css">
+        li{
+            line-height: 1.5;
+            word-spacing: 2px;
+        }
+    </style>
+</head>
+<body bgcolor="azure">
+    <h1>Table</h1>
+    <p>HTML tables are used to arrange data into rows and columns. The fundamental structure of an HTML table involves several key elements</p>
+    <ul>
+        <li>table: This is the main container element that defines the entire table.</li>
+        <li>tr: Stands for "table row" and defines a row within the table.</li>
+        <li>th: Stands for "table header" and defines a header cell within a table row. Text in "th" elements is typically bold and centered by default. </li>
+        <li>td: Stands for "table data" and defines a standard data cell within a table row. Text in "td" elements is typically regular and left-aligned by default. </li>
+    </ul>
+    <h3>Additional Table Elements and Attributes:</h3>
+    <p>
+        <ul>
+            <li>caption: Provides a short description or title for the table.</li>
+            <li>thead, tbody, tfoot: These elements are used to group rows into header, body, and footer sections, providing semantic structure and potentially influencing rendering (e.g., repeating headers on printed pages).</li>
+            <li>rowspan and colspan attributes: These attributes can be added to "th" or "td" elements to make a cell span multiple rows or columns, respectively. For example, <mark>td rowspan="2"</mark> would make a cell span two rows, and <mark>td colspan="3"</mark> would make it span three columns.</li>
+            <li>Styling: Tables can be styled using CSS to control aspects like borders, background colors, text alignment, cell padding, and more. For instance, <mark>border-collapse: collapse;</mark> can be used to remove the double borders between cells.</li>
+        </ul>
+    </p>
+    <div>
+        <p>For Example : 
+        </p>
+        <table border="1" cellpadding="10" cellspacing="4" bgcolor="beige">
+            <caption style="color:maroon; padding-bottom:2px">Budget table</caption>
+            <thead bgcolor="lightblue">
+                <tr>
+                    <th>Month</th>
+                    <th>Withdrawn</th>
+                    <th>Credit</th>
+                    <th>Balance</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>January</td>
+                    <td>300.00</td>
+                    <td >200.00</td>
+                    <td rowspan="2">500.00</td>
+                </tr>
+                <tr>
+                    <td>February</td>
+                    <td>250.00</td>
+                    <td>250.00</td>
+                    <!-- <td>300.00</td> -->
+                </tr>
+                <tr>
+                    <td>March</td>
+                    <td colspan="2" align="center">1500.00</td>
+                    <!-- <td>1000.00</td> -->
+                    <td>1500.00</td>
+                </tr>
+                <tr>
+                    <td>April</td>
+                    <td>1000.00</td>
+                    <td>2000.00</td>
+                    <td>3000.00</td>
+                </tr>
+            </tbody>
+            <!-- <tfoot>
+                
+            </tfoot> -->
+        </table>
+    </div>
+</body>
+</html>

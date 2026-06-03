@@ -1,0 +1,15 @@
+{
+  "name": "rest_api",
+  "version": "2.0.0",
+  "description": "api calling ",
+  "main": "basic_rest_api.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1",
+    "mongoose": "^9.2.3"
+  }
+}

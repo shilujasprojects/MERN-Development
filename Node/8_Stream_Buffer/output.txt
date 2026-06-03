@@ -1,0 +1,4 @@
+Hello World! 
+Stream example. 
+Goodbye!!!
+Data written to file.

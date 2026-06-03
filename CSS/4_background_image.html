@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Background Image </title>
+    <link rel="shortcut icon" type="image/jpg" href="images/icon.jpg">
+    <style type="text/css">
+        .bg_image{
+            background-image: url('images/bg_image_1.jpg');
+            background-repeat: no-repeat;
+            background-size: cover;
+
+        }
+    </style>
+</head>
+<body class="bg_image">
+    <h1>Background Image</h1>
+    <div>
+        <p>The background-image property in CSS is used to set one or more background images for an HTML element. </p><br>
+        <p>To set a single background image, use the url() function within the background-image property, specifying the path to your image file. The path can be relative (e.g., images/myimage.jpg) or absolute (e.g., http://example.com/images/myimage.jpg).</p>
+        <p>For Example : selector {
+  background-image: url("path/to/your/image.jpg");
+}</p><br>
+        <p>To specify multiple background images for an element by separating them with commas. The images are layered on top of each other, with the first image in the list being the topmost layer.</p>
+        <p>For Example : selector {
+  background-image: url("image1.png"), url("image2.gif");
+}</p><br>
+        <p>The background shorthand property allows you to set multiple background properties in a single declaration:</p>
+        <p>For Example : selector {
+  background: url("image.jpg") no-repeat center center / cover #f0f0f0;
+}</p><br>
+    </div>
+    <hr>
+    <div>
+        <h2>Controlling Background Image Behavior:</h2>
+            <p>Several other CSS properties can be used in conjunction with background-image to control its appearance and behavior:  </p>
+                <ul>
+                    <li>background-repeat: Controls how the background image repeats (e.g., no-repeat, repeat-x, repeat-y, repeat).</li>
+                    <li>background-position: Sets the starting position of the background image (e.g., center, top left, 50% 50%).</li>
+                    <li>background-size: Specifies the size of the background image (e.g., cover, contain, 100% auto, 50px 50px).</li>
+                    <li>background-attachment: Determines whether the background image scrolls with the content or remains fixed (e.g., scroll, fixed).</li>
+                    <li>background-color: Provides a fallback background color if the image fails to load or for areas not covered by the image.</li>
+                </ul>
+           
+        
+    </div>
+</body>
+</html>

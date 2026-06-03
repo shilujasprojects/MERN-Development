@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Border Style</title>
+    <link rel="shortcut icon" type="text/css" href="images/icon.jpg" />
+    <style type="text/css">
+
+      div {
+        border: 2px solid maroon;
+        margin: 5% 4%;
+        padding: 3% 0 3% 2%;
+      }
+
+      /* solid,dotted,dashed,double,groove - values of border  */
+      
+      #border1{
+        border: 2px green;
+        border-style: solid dashed double dotted ;
+      }
+
+      #border2{
+        border: 2px dashed blueviolet;
+      }
+
+
+    </style>
+  </head>
+  <body>
+    <h1 align="center" style="color:darkslategrey; text-decoration: underline; text-transform: capitalize;">border style property</h1>
+
+    <p style="border: 2px none orangered;">
+      The border-style property in CSS controls the visual appearance of an
+      element's border. It can be applied to all four sides of an element or to
+      individual sides (top, right, bottom, left).
+    </p>
+    <div>
+      <p><strong> Values for border-style:</strong></p>
+      <ul>
+        <li>none: No border is displayed.</li>
+        <li>
+          hidden: Similar to none, but can be affected by specific rendering
+          scenarios (e.g., table borders).
+        </li>
+        <li>dotted: A border composed of a series of dots.</li>
+        <li>dashed: A border composed of a series of dashes.</li>
+        <li>solid: A single, continuous line border.</li>
+        <li>double: A border with two parallel lines.</li>
+        <li>groove: A 3D grooved effect, appearing carved into the page.</li>
+        <li>ridge: A 3D ridged effect, appearing raised from the page.</li>
+        <li>inset: A 3D inset effect, appearing pushed into the page.</li>
+        <li>outset: A 3D outset effect, appearing popped out from the page.</li>
+      </ul>
+    </div>
+   
+
+    <div id="border1">
+         <h3>Applying border-style:</h3>
+      <p>
+        The border-style property can accept one, two, three, or four values:
+      </p>
+      <ul>
+        <li>One value: Applies the same style to all four borders.</li>
+        <p>For Example : p { border-style: solid; }</p>
+        <li>
+          Two values: The first value applies to the top and bottom borders, and
+          the second value applies to the left and right borders.
+        </li>
+        <p>p { border-style: solid dotted; }</p>
+        <li>
+          Three values: The first value applies to the top border, the second to
+          the left and right borders, and the third to the bottom border.
+        </li>
+        <p>p { border-style: solid dotted double; }</p>
+        <li>
+          Four values: Applies styles to the top, right, bottom, and left
+          borders in that order (clockwise).
+        </li>
+        <p>p { border-style: solid dotted double dashed; }</p>
+      </ul>
+    </div>
+
+    <div id="border2">
+        <h3>Individual Border Styles:</h3>
+    <p>
+      You can also set the style for individual borders using specific
+      properties: border-top-style, border-right-style, border-bottom-style, and
+      border-left-style.
+    </p>
+    <p>
+      For Example : .my-element { border-top-style: solid; border-right-style:
+      dashed; border-bottom-style: double; border-left-style: dotted; }
+    </p>
+    </div>
+    
+  </body>
+</html>

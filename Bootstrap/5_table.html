@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Table</title>
+    <link rel="shortcut icon" type="image/jpg" href="images/icon.jpg">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+</head>
+<body>
+    <div class="container mt-5">
+        <h1 align="center" style="padding: 10px; margin: 10px;">Table class in Bootstrap</h1>
+
+        <h3 >Basic Table Styling:</h3>
+        <p>Bootstrap provides a comprehensive set of classes for styling HTML tables, enhancing their appearance and functionality. These classes can be applied to the "table" element, "tr" elements, or individual "td" elements.
+            <br>
+            .table: This is the fundamental class that adds basic styling to a table, including light padding and horizontal dividers.</p>
+        <h3>
+            Contextual Classes :
+            </h3>
+        <p>Contextual classes can be used to color the table, table rows or table cells. The calsses that can used are : </p>
+        <ul>
+            <li>.table-primary: Indicates an important or primary action (blue).</li>
+            <li>.table-secondary: Indicates a slightly less important action (grey).</li>
+            <li>.table-success: Indicates a successful or positive action (green).</li>
+            <li>.table-danger: Indicates a failure, danger, or negative action (red).</li>
+            <li>.table-warning: Indicates a warning that might need attention (yellow).</li>
+            <li>.table-info: Indicates a neutral informative change or action (light blue).</li>
+            <li>.table-active: Applies the hover color to a table row or cell, often used to indicate a selected or active state.</li>
+        </ul>
+        <hr>
+        <h3>Enhanced Table Styling : </h3>
+        <ul>
+            <li>.table-striped: Adds zebra-striping to table rows within the <mark>tbody</mark> for improved readability.</li>
+        <li>.table-bordered: Adds borders on all sides of the table and its cells.</li>
+        <li>.table-hover: Enables a hover state on table rows within a <mark>tbody</mark>, highlighting the row when the mouse pointer is over it.</li>
+        <li>.table-dark: Applies a dark background and light text to the table.</li>
+        <li>.table-light: Applies a light background and dark text to the table.</li>
+        </ul>
+        <hr>
+        <h3>Responsive Tables : </h3>
+        <p>.table-responsive: This class is applied to a parent <mark>div</mark> element wrapping the <mark>table</mark>. It makes the table horizontally scrollable on smaller screens, preventing content from overflowing.</p>
+<hr>
+        <p>For Example :
+        </p>
+        <table class="table">
+            <thead>
+                <th>Type of Class</th>
+                <th> Name </th>
+                <th>Email</th>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Default</td>
+                    <td>data</td>
+                    <td>def@gmail.com</td>
+                </tr>
+                <tr class="table-primary ">
+                    <td>Primary</td>
+                    <td>Doe</td>
+                    <td>doe@gmail.com</td>
+                </tr>
+               
+                <tr class="table-success">
+                    <td>Success</td>
+                    <td>Ajnana</td>
+                    <td>anju@gmail.com</td>
+                </tr>
+                <tr class="table-danger">
+                    <td>Danger</td>
+                    <td>Jas</td>
+                    <td>jazz@gmail.com</td>
+                </tr>
+                <tr class="table-info">
+                    <td>Info</td>
+                    <td>rima</td>
+                    <td>rima@gmail.com</td>
+                </tr>
+                <tr class="table-warning">
+                    <td>Warning</td>
+                    <td>jaleel</td>
+                    <td>jaleel@gmail.com</td>
+                </tr>
+                <tr class="table-active">
+                    <td>Active</td>
+                    <td>zoya</td>
+                    <td>zoya@gmail.com</td>
+                </tr>
+                 
+                 <tr class="table-light">
+                    <td>Light</td>
+                    <td>Angie</td>
+                    <td>angie@gmail.com</td>
+                </tr>
+                <tr class="table-secondary">
+                    <td>Secondary</td>
+                    <td>Joe</td>
+                    <td>joe@gmail.com</td>
+                </tr>
+                 <tr class="table-dark">
+                    <td>Dark</td>
+                    <td>Yara</td>
+                    <td>yara@gmail.com</td>
+                </tr>
+                
+            </tbody>
+
+        </table>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script> 
+
+</body>
+</html>

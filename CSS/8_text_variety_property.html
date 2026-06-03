@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Text Variety</title>
+    <link rel="shortcut icon" type="image/jpg" href="images/icon.jpg" />
+    <style type="text/css">
+
+        div{
+            border: 0px solid crimson;
+            padding: 13px;
+            margin: 50px;
+            box-shadow: purple 0px 54px 55px, greenyellow  0px -12px 30px,purple  0px 4px 6px,greenyellow 0px 12px 13px,purple  0px -3px 5px;
+        }
+
+        h1{
+            text-align:center;
+            color: chocolate;
+            text-transform: uppercase;    /* Values are : uppercase,lowercase,capitalize */  
+            text-shadow: 2px 2px yellowgreen ;
+            font-size: 50px;
+        }
+
+        body{
+            background-color: beige;
+        }
+
+        p{
+            text-align: justify;
+            text-indent: 100px;
+            word-spacing : 5px;
+            letter-spacing: 1px;
+            line-height : 1.5;
+        }
+
+        #para{
+            text-align: left;
+            text-indent: 2px;
+        }
+
+        a{
+            text-decoration: line-through;   /* Values are : underline,overline,none,line-through */
+            
+        }
+
+    </style>
+  </head>
+  <body>
+    <div>
+      <h1>Text Variety Properties</h1>
+      <p>
+        The term "text variety property" is not a standard or official CSS
+        property. It appears to be a colloquial or informal way of referring to
+        various CSS properties that allow for styling and transforming text in
+        different ways.
+      </p>
+      <p id="para">
+        Here are some of the key CSS properties that provide <a href="#">"text variety"</a> or
+        allow for diverse text styling:
+      </p>
+      <ol>
+        <li>text-transform:</li>
+        <ul>
+          <li>Controls the capitalization of text.</li>
+          <li>Values include uppercase, lowercase, capitalize, and none.</li>
+          <p>For Example : h1 { text-transform: uppercase; }</p>
+        </ul>
+        <li>text-decoration:</li>
+        <ul>
+          <li>
+            Adds decorative lines to text, such as underline, overline,
+            line-through, or none. It is a shorthand for text-decoration-line,
+            text-decoration-color, text-decoration-style, and
+            text-decoration-thickness.
+          </li>
+          <p>For Example : a { text-decoration: underline wavy blue; }</p>
+        </ul>
+        <li>letter-spacing and word-spacing:</li>
+        <ul>
+          <li>
+            Control the spacing between characters and words, respectively.
+          </li>
+          <p>For Example : p { letter-spacing: 2px; word-spacing: 5px; }</p>
+        </ul>
+        <li>text-align:</li>
+        <ul>
+          <li>Aligns the text horizontally within its container.</li>
+          <li>Values include left, right, center, and justify.</li>
+          <p>For Example : div { text-align: center; }</p>
+        </ul>
+        <li>text-indent: </li>
+        <ul>
+          <li>
+            This property sets the length of empty space (indentation) before the first line of text in a block element.
+          </li>
+          <p>For Example :     p {
+      text-indent: 50px; /* Indents the first line of paragraphs by 50 pixels */
+    }</p>
+        </ul>
+        <li>text-shadow: </li>
+        <ul>
+          <li> This property adds shadow effects to text. It can take multiple shadow values, separated by commas, allowing for layered shadows. Each shadow value typically consists of horizontal offset, vertical offset, blur radius (optional), and color (optional).</li>
+          
+          <p>For Example :     h1 {
+      text-shadow: 2px 2px 4px #000000; /* Creates a black shadow offset by 2px horizontally and vertically, with a 4px blur */
+    }</p>
+        </ul>
+        <li>line-height:</li>
+        <ul>
+          <li>
+          This property sets the height of each line of text within an element, effectively controlling the spacing between lines. It can be specified as a number (a multiplier of the font size), a length unit, or a percentage.
+          </li>
+          <p>For Example :     p {
+      line-height: 1.5; /* Sets line height to 1.5 times the font size */
+    }</p>
+        </ul>
+        <li>box-shadow:</li>
+        <ul>
+          <li>This property adds shadow effects around an element's frame. Similar to text-shadow, it can take multiple shadow values separated by commas. Each shadow value typically includes horizontal offset, vertical offset, blur radius (optional), spread radius (optional), color (optional), and the inset keyword (optional, for inner shadows).</li>
+          
+          <p>For Example :     div {
+      box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.5); /* Creates a semi-transparent black shadow offset by 5px horizontally and vertically, with a 10px blur */
+    }</p>
+        </ul>
+      </ol>
+    </div>
+  </body>
+</html>

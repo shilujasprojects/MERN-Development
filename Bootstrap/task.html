@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task</title>
+   <link rel="shortcut icon" type="image/jpg" href="images/icon.jpg">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+
+    <style type="text/css">
+        nav{
+            text-transform: uppercase;
+            font-weight: 600;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .navbar-brand{
+            font-size: xx-large;
+            color: #14a2c7;
+            font-weight:750;
+        }
+
+        @media screen and (max-width: 767px){
+            .navbar-brand{
+            font-size: 25px;
+            color: #14a2c7;
+            font-weight:750;
+            }
+        }
+        
+        .navbar-nav .nav-link:hover{
+            color: #14a2c7;
+        }
+
+
+        h2{
+            font-weight: 600;
+            font-size: 60px;
+            text-transform: uppercase;
+            /* justify-content: center;
+            align-items: center; */
+            /* position: absolute; */
+            /* padding-top: 0px; */
+
+        }
+
+        section{
+            justify-content: center;
+            align-items: center;
+            margin: 100px;
+        }
+
+        section h1{
+            color: #14a2c7;;
+            text-transform: uppercase;
+            text-align: center;
+            font-family:Arial, Helvetica, sans-serif;
+            font-weight: 600;
+        }
+
+        #para{
+            padding-top: 20px;
+            text-indent: 100px;
+            word-spacing: 2px;
+            text-align: center;
+        }
+
+        @media screen and (max-width : 767px) {       /* SM & XS devices */
+           #para{
+            text-indent: 3px;
+           } 
+        }
+
+        .carousel-item{
+            position: relative;
+        }
+
+        .absolute{
+            position: absolute;
+            top: -350%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 100%;
+            text-align: center;
+        }
+ 
+        @media (max-width: 767px){
+            .absolute{
+                top: -500%;   /* push text to middle */
+                font-size: 30px; /* smaller text for mobiles */
+            }
+        }
+
+        .click{
+            color: white;
+            background-color:  #14a2c7;;
+            border: #14a2c7;
+            padding: 10px;
+            /* border-radius: none; */
+        }
+
+        .icon-box{
+            justify-content: center;
+            margin-bottom: 10px;
+            display: flex;
+        }
+
+        .icon-circle{
+            border-radius: 50%;
+            height: 125px;
+            width: 125px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #14a2c7;
+            box-shadow: rgba(185, 174, 174, 0.35) 0px 5px 15px;
+            margin-top: 20px;
+
+        }
+        .icon-circle i{
+            color: white;
+            font-size: 50px;
+        }
+
+        .card{
+            margin-bottom: 70px;
+        }
+       
+        .card-body p{
+            text-align: center;
+        }
+
+        footer h3{
+            padding:10px;
+            color: #14a2c7;
+            text-transform: uppercase;
+            
+        }
+
+        footer ul{
+            padding-left: 10px;
+            margin-left: 0;
+        }
+
+        footer li{
+            align-items: start;
+            text-transform: capitalize;
+            color: white;
+            margin-bottom: 5px;
+        }
+
+
+    </style>
+</head>
+<body>
+    <!-- Navbar Section -->
+    <nav class="navbar navbar-expand-lg bg-light fixed-top">
+        
+            <img src="images/corpone_logo.png" alt="corpone_logo" class="img-fluid">
+            <h1 class="navbar-brand">corpone</h1>
+
+            <!-- mobile size (responsive hamburger icon invoking) -->
+            <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarMobile" aria-controls="navbarMobile" aria-expanded="false">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse justify-content-center" id="navbarMobile">
+                <ul class="navbar-nav hover-overlay">
+                    <li><a href="#" class="nav-link active">home</a></li>
+                    <li><a href="#" class="nav-link">firm profile</a></li>
+                    <li><a href="#" class="nav-link">services</a></li>
+                    <li><a href="#" class="nav-link">projects</a></li>
+                    <li><a href="#" class="nav-link">contact</a></li>
+                </ul>
+
+            </div>
+    </nav>
+<!-- 
+    <div class="container-fluid"> -->
+        
+    <!-- Section -carousel images -->
+     <div id="navMobile" class="carousel slide" data-bs-ride="carousel">
+        <!-- <div style="position: relative; text-transform: uppercase; justify-content: center; align-items: center;">
+            <h2 >we have tailored solutions for vivid industries</h2>
+
+        </div> -->
+
+         <!-- Carousel indicators/dots (inside the image like - - -) -->
+        <div class="carousel-indicators">
+            <button type="button"  data-bs-target="#navMobile" data-bs-slide-to="0" class="active"></button>
+            <button type="button" data-bs-target="#navMobile" data-bs-slide-to="1"></button>
+            <button type="button" data-bs-target="#navMobile" data-bs-slide-to="2"></button>
+        </div>
+
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="images/pic1.jpg" alt="black image" class="img-fluid" style=" height: 600px; width: 100%;">   <!-- background-size: cover; -->
+         
+                <div class="carousel-caption">
+                    <h2 class="absolute">we have tailored solutions for vivid industries</h2>
+    
+            </div>
+            </div>
+          
+            <div class="carousel-item">
+                <img src="images/pic3.jpg" alt="black image" class="img-fluid" style=" height: 600px; width: 100%;">
+
+            </div>
+
+            <div class="carousel-item">
+                <img src="images/pic2.jpg" alt="black image" class="img-fluid" style="height: 600px; width: 100%;">
+            </div>
+
+
+        </div>
+
+        <button type="button" class="carousel-control-prev" data-bs-target="#navMobile" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+
+        <button type="button" class="carousel-control-next" data-bs-target="#navMobile" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+
+        </button>
+       
+        
+    </div>
+
+    <section class="container">
+        <h1 >expertise of more than 10 years </h1>
+        <p id="para">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Reiciendis amet id voluptatum maxime illum explicabo magni, aspernatur ex obcaecati beatae repellendus quidem error nemo eius aliquid ducimus eligendi tempore nobis. Lorem ipsum dolor, sit amet consectetur adipisicing elit. Optio porro vitae consequuntur doloremque illo temporibus rem eum a ullam ad placeat ipsam, necessitatibus cum tenetur rerum nisi reiciendis quas quo. Lorem ipsum dolor sit amet consectetur adipisicing elit. Error ut odio assumenda eaque amet dicta mollitia optio corrupti harum dignissimos, laboriosam provident maxime molestias, aliquam enim autem veniam eos commodi? Lorem ipsum, dolor sit amet consectetur adipisicing elit. Corporis repellendus, dolor accusantium blanditiis aspernatur neque voluptate dolore aliquam officia, adipisci, reiciendis voluptas! Error nesciunt voluptates ex nam dolores. Numquam, libero.</p>
+        <center>
+            <button type="button" class="click">Click Now</button>
+        </center>
+        
+    </section>
+
+    <div class="container-fluid" style="background-color: #E8E8E8 ; ">
+        <section class="container" style="margin-bottom: 0px;">
+        <h1  style="padding-top: 30px; padding-bottom: 30px;">What we do?</h1>
+        <div class="row">
+            <div class="col-lg-4 col-md-6 col-sm-12"">
+                <div class="card">
+                    <!-- <div class="card-header"> -->
+                        <div class="icon-box">
+                            <div class="icon-circle">
+                                <i class="bi bi-gear"></i> 
+                            </div>
+                        </div>
+                    <!-- </div> -->
+                    <div class="card-body">
+                        <h3 align="center" style="font-weight: bold; padding-bottom: 20px;">Technology Services</h3>
+                        <p >Lorem, ipsum dolor sit amet consectetur adipisicing elit. Animi officiis ullam vel voluptatum eius rem quas corrupti accusamus iste eveniet quo, nam quos, vero quae maxime. Consequuntur mollitia nam assumenda!</p>
+                        <center>
+                            <button type="button" class="click">More Details</button>
+                        </center>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6 col-sm-12">
+                <div class="card">
+                    <!-- <div class="card-header"> -->
+                        <div class="icon-box">
+                            <div class="icon-circle">
+                                <i class="bi bi-cash-coin"></i> 
+                            </div>
+                        </div>
+                    <!-- </div> -->
+                    <div class="card-body">
+                        <h3 align="center" style="font-weight: bold; padding-bottom: 20px;">Economic Services</h3>
+                        <p >Lorem, ipsum dolor sit amet consectetur adipisicing elit. Animi officiis ullam vel voluptatum eius rem quas corrupti accusamus iste eveniet quo, nam quos, vero quae maxime. Consequuntur mollitia nam assumenda!</p>
+                        <center>
+                            <button type="button" class="click">More Details</button>
+                        </center>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6 col-sm-12">
+                <div class="card">
+                    <!-- <div class="card-header"> -->
+                        <div class="icon-box">
+                            <div class="icon-circle">
+                                <i class="bi bi-search"></i> 
+                            </div>
+                        </div>
+                    <!-- </div> -->
+                    <div class="card-body">
+                        <h3 align="center" style="font-weight: bold; padding-bottom: 20px;">Marketing Services</h3>
+                        <p >Lorem, ipsum dolor sit amet consectetur adipisicing elit. Animi officiis ullam vel voluptatum eius rem quas corrupti accusamus iste eveniet quo, nam quos, vero quae maxime. Consequuntur mollitia nam assumenda!</p>
+                        <center>
+                            <button type="button" class="click">More Details</button>
+                        </center>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    </div>
+
+    <footer class="container-fluid" style="background-color: black;">
+        <div class="row">
+            <div class=" col-lg-3 col-md-6 col-sm-12"">
+                <h3>Navigation</h3>
+                <ul type="none">
+                    <li>home</li>
+                    <li>Firm Profile</li>
+                    <li>services</li>
+                    <li>events</li>
+                    <li>contact</li>
+                </ul>
+            </div>
+            <div class="col-lg-3 col-md-6 col-sm-12"">
+                <h3>services</h3>
+                <ul type="none">
+                    <li>client services</li>
+                        <ul type="none">
+                            <li>economic consulting</li>
+                            <li>startegic communications</li>
+                            <li>technology consulting</li>
+                        </ul>
+                    <li>executive services</li>
+                    
+                </ul>
+            </div>
+            <div class="col-lg-3 col-md-6 col-sm-12"">
+                 <h3>Archives</h3>
+                <ul type="none">
+                    <li>july 2014</li>
+                    <li>sept 2014</li>
+                    <li>dec 2014</li>
+                    <li>march 2015</li>
+                    <li>june 2015</li>
+                </ul>
+            </div>
+            <div class="col-lg-3 col-md-6 col-sm-12"">
+                 <h3>recent posts</h3>
+                <ul type="none">
+                    <li>Arenenn nonummy</li>
+                    <li>henderit mauselichs</li>
+                    <li>ulstuux fythiy</li>
+                    <li>vitamennn caompany</li>
+                    <li>preseny youpiixg</li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4" crossorigin="anonymous"></script>
+   
+</body>
+</html>

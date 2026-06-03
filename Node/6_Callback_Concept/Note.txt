@@ -1,0 +1,27 @@
+In Node.JS, a callback is a function passed as an argument to another function, which is executed after the completion of an asynchronous operation.
+
+Callbacks are a fundamental concept in Node.js because it uses an asynchronous, non-blocking I/O model.
+
+Key Concepts :
+
+1. Aynchronous Programming ----  Node.js performs I/O operations (example; file reading, database queries) without blocking the execution of 
+    other operations.
+
+2. Callback Functions ----  A function that is called when an asynchronous opeartion completes.
+
+3. A callback typically ----- Receives error as the first parameter (err).
+                              Receives the result of the opeartion as the subsequent parameter(s).
+                            
+                                Example : 
+                                        fs.readFile('example.txt','utf-8',(err,data) =>{
+                                            if(err){
+
+                                                //Handle error
+
+                                                console.error('Error : ',err);
+                                            } else {
+                                               //Process the data
+                                               
+                                               console.log('File Data : ',data);
+                                            }
+                                        });

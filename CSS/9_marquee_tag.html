@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marquee Tag </title>
+    <link rel="shortcut icon" type="image/jpg" href="images/icon.jpg">
+    <style type="text/css">
+        h1{
+            text-align: center;
+            
+        }
+        body{
+            background-color: azure;
+        }
+    </style>
+
+</head>
+<body>
+    <h1> Marquee Tag</h1>
+    <p>The "marquee" tag is a container tag of HTML that is implemented for creating scrollable text or images within a web page from either left to right or vice versa, or top to bottom or vice versa.</p>
+    <p>Attribites Used :
+        <ul>
+            <li>direction : provides the direction or way in which your marquee will allow you to scroll. The value of this attribute can be: left, right, up, or down</li>
+            <li>behavior : 	provides the scrolling type in a marquee. That scrolling can be like sliding, scrolling, or alternate</li>
+            <li>width : provides the width or breadth of a marquee. For example width="10" or width="20%"</li>
+            <li>height : provides the height or length of a marquee. For example height="20" or height="30%"</li>
+            <li>scrollamount : 	provides value for speeding the marquee feature</li>
+        </ul>
+    </p>
+    
+    <h3>Scroll Up</h3>
+    <p>
+        <marquee direction="up" width="50%" height="70">
+            This is a sample scrolling text that has scrolls in the upper direction.
+        </marquee>
+    </p>
+    
+    <h3>Scorll Left to Right</h3>
+    <p>
+        <marquee direction="right" width="50%" height="70">
+            This is a sample scrolling text that has scrolls texts to the right.
+        </marquee>
+    </p>
+
+    <h3>Scorll Right to Left</h3>
+    <p>
+        <marquee direction="left" width="70%" height="50">
+            This is a sample scrolling text that has scrolls texts to the left.
+        </marquee>
+    </p>
+
+    <h3>Scroll Down</h3>
+    <p>
+        <marquee direction="down" width="50%" height="70">
+            This is a sample scrolling text that has scrolls in the down direction.
+        </marquee>
+    </p>
+    <hr>
+
+    <h3>Scrolling Speed :</h3>
+        <p>Marquee speed can be changed using the "scrollmount" attribute. For example, if you are using scrollmount="1", then it sets the marque to scroll very slowly, and as you increase the "scrollmount," the scrolling speed will also increase.</p>
+        <p>For Example :
+            <marquee direction="left" scrollamount="30">Scroll right to Left of speed 30</marquee><br>
+            <marquee direction="up" scrollamount="10">Scroll Up of speed 10</marquee><br>
+            <marquee direction="right" scrollamount="40">Scroll left to right of speed 40</marquee><br>
+            <marquee direction="down" scrollamount="5">Scroll down of speed 5</marquee><br>
+        </p><br>
+    <hr>
+
+    <h3>Behaviour type of Sliding : </h3>
+    <p>For Example : </p><br>
+        <marquee behavior="slide" direction="left" scrollamount="10">Scroll text with "slide" behavoiur</marquee><br><br>
+        <marquee behavior="slide" direction="right" scrollamount="20">Scroll text with "slide" behavoiur</marquee><br><br>
+        <marquee behavior="slide" scrollamount="30">Scroll text with "slide" behavoiur</marquee><br><br>
+    <hr>
+
+    <h3>Behaviour type of Alternate : </h3>
+    <p>For Example : </p><br>
+        <marquee behavior="alternate" scrollamount="25">Scroll text with "alternate" behavoiur</marquee><br><br>
+    <hr>
+
+    <h3>Behaviour type of Scrolling : </h3>
+    <p>For Example : </p><br>
+        <marquee behavior="scroll" scrollamount="35">Scroll text with "scrolling" behavoiur</marquee><br><br>
+    <hr>
+
+    <h3>Scroll Image : </h3>
+
+    <p>Alternate with scrollamount - 10</p>
+    <marquee behavior="alternate" scrollamount="10">
+        <img src="images/pic1.jpg" alt="girl image" style="width: 150px; height: 150px;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <img src="images/icon.jpg" alt="speaker image" style="width: 150px; height: 150px;">
+    </marquee><br><br>
+
+    <p>Sliding with scrollamount - 20</p>
+    <marquee behavior="slide" scrollamount="20">
+        <img src="images/bg_image_1.jpg" alt="bg 1" style="width: 150px; height: 150px;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <img src="images/bg_white.webp" alt="bg white" style="width: 150px; height: 150px;">
+    </marquee>
+
+    <p>Scrolling with scrollamount - 30</p>
+    <marquee behavior="scroll" scrollamount="30">
+        <img src="images/pic2.jpg" alt="kid image" style="width: 150px; height: 150px;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <img src="images/pic3.jpg" alt="doctor and patient" style="width: 150px; height: 150px;">
+    </marquee>
+    
+</body>
+</html>

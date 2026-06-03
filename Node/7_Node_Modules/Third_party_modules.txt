@@ -1,0 +1,16 @@
+Using Third-Party Modules
+
+1. Install a Module :-
+
+    Example; Install lodash :
+
+        npm install lodash
+
+    Import and Use lodash :
+
+        const _ = require('lodash');
+
+        const numbers = [ 1,2,3, 4 ];
+        const doubled = _.map(numbers, n=> n * 2 );
+
+        console.log(doubled);   // Output : [ 2,4,6,8 ]

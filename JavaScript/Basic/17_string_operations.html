@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>String Operations</title>
+</head>
+<body>
+    <h4>Javascript strings are immutable (cannot be directly)</h4>
+    <h4>Slice - important string method  : </h4>
+    <p>Extracts part of a string 
+        syntax : slice(start,end)
+    </p>
+    <script type="text/javascript">
+
+        
+        
+        const empty = "";
+
+        //Javascript strings are immutable (cannot be directly)
+        //Extracts part of a string 
+        //syntax : slice(start,end)
+
+        const text = "Javascript";
+        document.write("Initial text value before slicing : "+text);
+
+        //slice from 0 to 4 characters
+        document.write("<br><br>Slicing characters from 0 to 4 (index from 0 to 3) : "+text.slice(0,4));     //Java
+       
+
+        //slice from 4 characters onwards
+        document.write("<br><br>Slicing from 4th characters onwards (index from 4 ) : "+text.slice(4));     //Script
+
+
+        //spit - converts string -> array
+        document.write("<br><br><br><b>Split (Separator) operator converts strings into array : </b>");
+
+        const sentence = "Hello World React";
+        document.write("<br><br>Initial sentence value before spliting : "+sentence);
+
+        document.write("<br><br> Spliting : "+sentence.split(" "));        //Hello,World,React
+
+        
+        //includes (substring) - checks is the text exists -> returns true/false
+        document.write("<br><br><br><b>Include (Substring) operator checks is the text exists or not by returns true/false : </b>");
+        
+        const message = "Shii lublu tibiyan pk"
+        document.write("<br><br>Initial message value before checking : "+message);
+
+        document.write("<br><br> Checking whether it contain 'lublu' word : "+message.includes("lublu"));    //true
+        document.write("<br><br> Checking whether it contain 'shilu' word : "+message.includes("shilu"));    //false
+
+        //Convert into uppercase text
+        document.write("<br><br><br><b>Converting text into uppercase text : </b>");
+        
+        const name = "shilu jas";
+        document.write("<br><br>Initial name  value before converting to uppercase : "+name);
+
+        document.write("<br><br> Converting name into uppercase : "+name.toUpperCase());    //SHILU JAS
+
+        //Convert into lowercase text
+        document.write("<br><br><br><b>Converting text into lowercase text : </b>");
+        
+        const data = "adhil";
+        document.write("<br><br>Initial name  value before converting to lowercase : "+data);
+
+        document.write("<br><br> Converting name into lowercase : "+data.toLowerCase());    //adhil
+
+        //trim - removes spaces from both sides 
+        document.write("<br><br><br><b>Trim method - removes spaces from both sides : </b>");
+        
+        const value = "  React JS  ";
+        document.write("<br><br>Initial value before triming : "+value);
+
+        document.write("<br><br> Trim : "+value.trim());    //"React JS"
+
+        
+        //replace - replacing old with new : replace (old,new)
+        document.write("<br><br><br><b>Replace method - replacing old with new -> replace (old,new)  : </b>");
+        
+        const msg = "I love Javascript";
+        document.write("<br><br>Initial value before replacing : "+msg);
+
+        document.write("<br><br> Replace Javascript into Python : "+msg.replace("Javascript","Python"));    //"I love Python"
+
+         //charAt - Character extract -> charAt(index) 
+        document.write("<br><br><br><b>ChartAt method - Character extract -> charAt(index)  : </b>");
+        
+        const data2 = "Chittary";
+        document.write("<br><br>Initial value : "+data2);
+
+        document.write("<br><br> ChartAt at index 0 : "+data2.charAt(0));    //"C"
+
+         //Length - Detemine the length of the character
+        document.write("<br><br><br><b>Length method - Detemine the length of the character  : </b>");
+        
+        const len = "Chittary";
+        document.write("<br><br>Initial value : "+len);
+
+        document.write("<br><br> Length of the word : "+len.length);    //"8"
+
+        
+        
+        
+
+
+        
+        
+
+    </script>
+    
+</body>
+</html>

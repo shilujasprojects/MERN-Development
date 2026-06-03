@@ -1,0 +1,23 @@
+.service-card {
+  background: #f2ebe2;
+  border-radius: 20px;
+  padding: 25px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  border: 2px solid transparent;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+}
+
+.service-card.active {
+  border: 2px solid #062036;
+  background: #e0d2c1;
+}
+
+.summary-box {
+  background: #062036;
+  color: white;
+  border-radius: 15px;
+}

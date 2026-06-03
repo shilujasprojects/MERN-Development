@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Function Types</title>
+</head>
+<body>
+    <script type="text/javascript">
+
+        // Function without parameter and return type
+
+        function sum1(){
+            n1=10;
+            n2=20;
+            
+            document.write("Sum of n1 and n2 : "+(n1+n2));
+        }
+        sum1();
+
+        // Function with parameter and without return type
+
+        function sum2(n1,n2){
+            // result = n1+n2;
+            document.write("<br><br>"+(n1+n2)+" is the sum of n1 and n2");
+        }
+        sum2(25,30);
+
+        // Function with return type and without parameter
+        function sum3(){
+            n1=30;
+            n2=60;
+            return n1+n2;
+        }
+        var result= sum3();
+        document.write("<br><br>Sum of n1 and n2 : "+result);
+
+        //Fumction with parameter and return type
+        function sum4(n1,n2){
+            return n1+n2;
+        }
+        var answer = sum4(10,40);
+        document.write("<br><br>"+(answer)+" is the sum of n1 and n2");
+
+        //Global Scope
+        var x=65;       //Global variable declaration
+
+        function showX(){
+            document.write("<br><br><br>Global variable value : "+x);   // x variable can access Globally
+            
+        }
+        showX();
+
+
+        // Local scope
+        function test(){
+            var y = 45;
+            document.write("<br><br>Local variable value : "+y);    // y variable can access only locally
+        }
+        test();
+
+        document.write("<br><br><br>Global variable called outside  : "+x);
+        document.write("<br><br>Local variable value : "+y);
+        
+        
+        
+
+    </script>
+    
+</body>
+</html>

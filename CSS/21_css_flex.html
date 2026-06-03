@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSS Flex</title>
+    <link rel="shortcut icon" type="image/jpg" href="images/icon.jpg" />
+    <style type="text/css">
+      ul li {
+        line-height: 1.5;
+      }
+
+      .container{
+        display : flex;
+        
+      }
+      /* .contain{
+         display : flex;
+      } */
+      .item{
+        background-color: beige;
+      }
+      
+      .box{
+        flex: 1;     /* flex - 1 : Equal width for all items 
+                        If use flex - 2,.... all act as flex-1   */
+        padding: 10px;
+        background-color: aqua;
+         margin-bottom: 5px;
+        border: 2px solid gray;
+      }
+
+      h1{
+        text-transform: uppercase;
+        text-align: center;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>css flex</h1>
+    <!-- <div class="container"> -->
+      <div class="item">
+        
+        CSS Flexbox, or the Flexible Box Layout module, is a one-dimensional CSS
+        layout model designed for distributing space between items and powerful
+        alignment capabilities. It is particularly useful for arranging items
+        within a container along a single axis (either horizontally as a row or
+        vertically as a column).
+        <p>Core Concepts:</p>
+        <ul>
+          <li>
+            Flex Container: An element becomes a flex container when its
+            <mark>display</mark> property is set to <mark>flex</mark> or
+            <mark>inline-flex</mark>. This container holds and manages the
+            layout of its direct children.
+          </li>
+          <p>
+            For Example ; .container { display: flex; /* Makes the element a
+            flex container */ }
+          </p>
+          <li>
+            Flex Items: The direct children of a flex container are called flex
+            items. These items are subject to the layout rules defined by the
+            flex container.
+          </li>
+        </ul>
+        <hr />
+      </div>
+      <div class="item">
+        <p>Key Properties for Flex Containers:</p>
+        <ul>
+          <li>
+            flex-direction: Defines the main axis (row or column) and the
+            direction (normal or reversed) in which flex items are placed.
+          </li>
+          <p>
+            .container { flex-direction: row; /* Default: items arranged
+            horizontally */ /* Other values: row-reverse, column, column-reverse
+            */ }
+          </p>
+          <li>
+            justify-content: Aligns flex items along the main axis, distributing
+            extra space.
+          </li>
+          <p>
+            .container { justify-content: center; /* Aligns items in the center
+            */ /* Other values: flex-start, flex-end, space-between,
+            space-around, space-evenly */ }
+          </p>
+          <li>
+            align-items: Aligns flex items along the cross axis (perpendicular
+            to the main axis).
+          </li>
+          <p>
+            .container { align-items: center; /* Aligns items to the center of
+            the cross axis */ /* Other values: flex-start, flex-end, stretch,
+            baseline */ }
+          </p>
+          <li>
+            flex-wrap: Controls whether flex items should wrap to multiple lines
+            or stay on a single line.
+          </li>
+          <p>
+            .container { flex-wrap: wrap; /* Allows items to wrap to the next
+            line */ /* Other values: nowrap (default), wrap-reverse */ }
+          </p>
+          <li>flex-flow: A shorthand for flex-direction and flex-wrap.</li>
+          <p>.container { flex-flow: row wrap; }</p>
+        </ul>
+        <hr />
+      </div>
+      <div class="item">
+        <p>Key Properties for Flex Items:</p>
+        <ul>
+          <li>
+            flex-grow: Specifies how much a flex item should grow relative to
+            the other flex items when there's available space.
+          </li>
+          <li>
+            flex-shrink: Specifies how much a flex item should shrink relative
+            to the other flex items when there's not enough space.
+          </li>
+          <li>
+            flex-basis: Defines the initial size of a flex item before any
+            growing or shrinking.
+          </li>
+          <li>
+            flex: A shorthand for
+            <mark>flex-grow, flex-shrink, and flex-basis</mark>
+          </li>
+          <p>
+            For Example : <br /><br />
+            .item { flex: 1 1 auto; /* flex-grow: 1, flex-shrink: 1, flex-basis:
+            auto */ }
+          </p>
+          <li>
+            order: Controls the visual order of individual flex items,
+            independent of their source order in the HTML.
+          </li>
+          <li>
+            align-self: Overrides the <mark>align-items</mark> property for a
+            specific flex item, allowing individual alignment along the cross
+            axis.
+          </li>
+        </ul>
+
+        <hr />
+      </div>
+       <!-- </div> -->
+      <p>Example of Box :</p>
+      <div class="container">
+      <div class="box">1</div>
+      <div class="box">2</div>
+      <div class="box">3</div>
+     
+   
+    </div>
+     <p>display : flex - make it flexible in responsive cases </p>
+      <p>flex : 1 - gives equal width for each box items</p>
+  </body>
+</html>

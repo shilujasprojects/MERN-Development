@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Internal CSS</title>
+    <link rel="shortcut icon" type="image/jpg" href="images/icon.jpg"> 
+    <style type="text/css">
+        h1{
+            color:blueviolet;
+            font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+            font-size: 35px;
+            font-weight: 90;
+            text-align: center;
+        }
+        .top{
+            color:rgb(181, 113, 11)
+        }
+        .first,.second,.third{
+            color: rgba(143, 230, 57, 0.795);
+            font-style: italic;
+        }
+        #one,#three{
+            color: rgb(84, 155, 209);
+            font-style: italic;
+        }
+        #two{
+            color: rgb(219, 52, 52);
+            font-family:'Gill Sans', 'Gill Sans MT', 'Calibri', 'Trebuchet MS';
+            font-size:x-large;
+            font-weight: 70;
+        }
+        #three li{
+            color:rgb(176, 114, 124);
+            font-family: Verdana, Geneva, 'Tahoma', sans-serif;
+            font-style: normal;
+        }
+    </style>
+</head>
+<body>
+    <h1>Types of CSS</h1>
+    <div class="top">
+        <p>There are three primary types of CSS (Cascading Style Sheets) used in web development, categorized by how they are implemented within an HTML document:</p>
+    <ol>
+        <li>Inline CSS</li>
+    <li>Internal (or Embedded) CSS</li>
+    <li>External CSS</li>
+</ol><br>
+<hr><br>
+    </div>
+    
+<dl class ="first">Inline CSS</dl>
+<dd>
+<ul type="disc" id="one">
+    <li>Implementation: Styles are applied directly to individual HTML elements using the "style" attribute within the opening tag of the element.</li>
+</ul>
+</dd>
+
+<dl class="second">Internal (or Embedded) CSS</dl>
+<dd>
+<ul type="circle" id="two">
+    <li>Implementation: Styles are defined within a "style" tag placed in the "head" section of an HTML document.</li>
+</ul>
+</dd>
+
+
+<dl class="third">External CSS</dl>
+<dd>
+<ul type="square" id="three">
+    <li>Implementation: Styles are defined in a "separate .css file" and linked to the HTML document using the "link" tag within the "head" section.</li>
+</ul>
+</dd><br><br>
+<hr>
+    
+</body>
+</html>

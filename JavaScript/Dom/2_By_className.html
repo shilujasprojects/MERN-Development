@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class Name</title>
+</head>
+<body>
+
+    <h3>Using className : </h3>
+    <p class="intro">The "className" property gets or sets the entire 'class' attribute as a single string</p>
+    <p class="intro">Finding Html elements by className</p>
+    <p class="intro">This example demostartes the <b>getElementsByClassName</b> method.</p>
+    <p> You can manage CSS classes on DOM elements using the className property (as a string) or the more versatile classList property (as an object with methods like add(), remove(), and toggle()). </p>
+    <p id="demo"></p>
+
+    <script>
+        const element = document.getElementsByClassName("intro");
+
+        document.getElementById("demo").innerHTML = '<br><br>The third paragraph (index 2) with class="intro" is : '+element[2].innerHTML;
+
+    </script>
+    
+</body>
+</html>

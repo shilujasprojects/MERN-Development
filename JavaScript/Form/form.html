@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <h1>Registration Form</h1><br>
+    <form  name="RegForm" onsubmit="return validateForm()">
+        <p>
+            <label for="name">Name : </label>
+            <input type="text" id="name" name="Name" placeholder="Enter your full name">
+            <span id="name-error" class="error-message"></span>
+
+        </p>
+
+        <p>
+            <label for="address"> Address : </label>
+            <input type="text" id="address" name="Address" maxlength="25" placeholder="Enter your address">
+            <span id="address-error" class="error-message"></span>
+        </p>
+        
+        <p>
+            <label for="email">Email : </label>
+            <input type="email" id="email" name="Email" maxlength="15" placeholder="Enter your email address">
+            <span id="email-error" class="error-message"></span>
+        </p>
+
+       <p>
+             <label for="password">Password : </label>
+            <input type="password" id="password" name="Password" placeholder="Enter your password" autocomplete="current-password">
+            <span id="password-error" class="error-message"></span>
+       </p>
+
+        <p>
+            <label for="course">Course : </label>
+            <select name="Course" id="course">
+                <option value="">----Select----</option>
+                <option value="mern">MERN</option>
+                <option value="php">PHP</option>
+                <option value="python">Python</option>
+                <option value="flutter">Flutter</option>
+
+            </select>
+            <span id="course-error" class="error-message"></span>
+        </p>
+
+        <p>
+            <label for="college">College Name : </label>
+            <textarea name="College" id="college" placeholder="Enter your college name"></textarea>
+            <span id="college-error" class="error-message"></span>
+        </p>
+
+        <p>
+            <input type="checkbox" id="agree" name="Agree"/>
+            <label for="agree">Agree the above given details are best to my acknowledge</label><br>
+            <span id="agree-error" class="error-message"></span>
+        </p>
+
+        <input type="submit" name="Submit" value="Submit">
+        <input type="reset" name="Reset" value="Reset">
+    </form>
+    
+    <script src="script.js"></script>
+
+</body>
+</html>

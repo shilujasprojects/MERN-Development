@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Background Attachment</title>
+    <link rel="shortcut icon" type="image/jpg" href="images/icon.jpg">
+    <style type="text/css">
+        body{
+            background-image: url('images/bg_white.webp');
+            background-size: cover;
+            background-attachment: fixed;
+        }
+    </style>
+</head>
+<body>
+    <h1>Background Attachment</h1>
+    <div>
+        <p>The CSS background-attachment property controls how a background image behaves when the user scrolls the page. It determines whether the background image scrolls with the content or remains fixed in the viewport.</p><br>
+        <p>The background-attachment property accepts the following values:</p>
+        <p>
+            <ul>
+                <li>scroll (default): The background image scrolls with the element's content. If the background is set on the body or html element, it scrolls with the entire page.</li>
+                <li>fixed: The background image remains fixed in the viewport, regardless of scrolling. The content of the element will scroll over the fixed background image.</li>
+                <li>local: The background image scrolls with the element's content, but only within the element's scrollable area. This is useful for elements with their own scrollbars.</li>
+                <li>initial: Sets the property to its default value (scroll).</li>
+                <li>inherit: Inherits the background-attachment value from its parent element.</li>
+            </ul>
+        </p><br>
+        <p>For Example :</p>
+        <p>body {
+  background-image: url("your-image.jpg");
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-attachment: fixed; /* This makes the image fixed */
+  background-size: cover; /* Optional: ensures the image covers the entire area */
+}</p><br>
+        <p>To make a background image scroll with the content (default behavior):</p><br>
+        <p>For Example :</p>
+        <p>body {
+  background-image: url("your-image.jpg");
+  background-attachment: scroll; /* This is the default, but can be explicitly set */
+}</p><br>
+<hr>
+    </div>
+    <div>
+        <h2>Questions : </h2>
+        <p>How to fit the background image in CSS?</p>
+        <p>To stretch the background image to cover the entire viewport, you can <mark>use 100vw for width and 100vh for height</mark>. In this example, background-size: 100vw 100vh; will stretch the background image to cover the entire viewport, both in width and height</p><br>
+        <p>How do I autofit an image in CSS?</p>
+        <p>To fix this, we can <mark>use the object-fit CSS property on the "img" element to determine how the image should be resized to fill its container</mark>. The object-fit property can be set with one of five values; the two commonly used values when you want to retain an image's aspect ratio are “contain” and “cover”.</p><br>
+    </div>
+    <div>
+        <h2>Questions : </h2>
+        <p>How to fit the background image in CSS?</p>
+        <p>To stretch the background image to cover the entire viewport, you can <mark>use 100vw for width and 100vh for height</mark>. In this example, background-size: 100vw 100vh; will stretch the background image to cover the entire viewport, both in width and height</p><br>
+        <p>How do I autofit an image in CSS?</p>
+        <p>To fix this, we can <mark>use the object-fit CSS property on the "img" element to determine how the image should be resized to fill its container</mark>. The object-fit property can be set with one of five values; the two commonly used values when you want to retain an image's aspect ratio are “contain” and “cover”.</p><br>
+    </div>
+    <div>
+        <h2>Questions : </h2>
+        <p>How to fit the background image in CSS?</p>
+        <p>To stretch the background image to cover the entire viewport, you can <mark>use 100vw for width and 100vh for height</mark>. In this example, background-size: 100vw 100vh; will stretch the background image to cover the entire viewport, both in width and height</p><br>
+        <p>How do I autofit an image in CSS?</p>
+        <p>To fix this, we can <mark>use the object-fit CSS property on the "img" element to determine how the image should be resized to fill its container</mark>. The object-fit property can be set with one of five values; the two commonly used values when you want to retain an image's aspect ratio are “contain” and “cover”.</p><br>
+    </div>
+</body>
+</html>

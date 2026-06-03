@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Function</title>
+</head>
+<body>
+    <script type="text/javascript">
+
+        function index()         // User -defined function
+        {
+            alert("Hello Shilu....");       // Inbuilt Function
+           
+        }
+
+        // Function storing to const variable using function keyword
+
+        const fun1 = function(){
+            alert("Function Storing in const varaiable using function keyword.");
+        }
+        // fun1();      Function Calling
+
+        // Function storing to const variation using arrow function
+
+        const fun2 = () =>{
+            alert("Function storing in const variable using arrow function.");
+        }
+        // fun2();
+        
+    </script>
+
+    <br><br>
+    <input type="submit" value="Show Message" onclick="index()"><br><br>
+    <input type="submit" value="Function keyword" onclick="fun1()"><br><br> 
+    <input type="button" value="Arrow Function" onclick="fun2()">
+    
+</body>
+</html>

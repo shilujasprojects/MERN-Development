@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+    <link rel="short icon" type="text/css" href="images/icon.jpg">
+    <style type="text/css">
+        div{
+            border: 4px solid maroon;
+            padding: 2%;
+            margin: 2%;
+            margin-right:50%;
+        }
+        h3{
+            text-transform: Capitalize;
+            /* padding: 6%; */
+            text-align: center;
+        }
+        body{
+            /* justify-content: center; */
+            margin-left: 500px;
+        }
+        
+    </style>
+
+</head>
+<body>
+    <!-- <h1>Form</h1> -->
+    <form method="post" action="#">
+       
+        <div>
+            <h3>fill up the form</h3>
+        <label>Name : </label>
+        <input type="text" name="name" placeholder="Enter the name" maxlength="10"><br><br>
+        <label>Email : </label>
+        <input type="email" name="email" placeholder="Enter email address" maxlength="15"><br><br>
+
+        <label>Password : </label>
+        <input type="password" name="pass" placeholder="Enter password" maxlength="8"><br><br>
+
+        <label for="">Gender : </label><br><br>
+        <input type="radio" name="gender" value="Male">Male<br>
+        <input type="radio" name="gender" value="Female">Female<br><br>
+
+        <label for="">Qualification : </label>
+        <select name="qualificaton" >
+            <option>-----Select from here-----</option>
+            <option value="pg">Post Graduate</option>
+            <option value="ug">Under Graduate</option>
+            <option value="diploma">Diploma Course</option>
+            <option value="plus two">Plus Two</option>
+        </select><br><br>
+
+        Set Time : <input type="time" name="tim" ><br><br>
+
+        Set Date : <input type="date" name="dat"><br><br>
+
+        Address : <textarea name="address"  maxlength="50"></textarea><br><br>
+
+        <input type="button" value="Read More"><br><br>
+        <!-- Address : <textarea name="address" rows="4" cols="7" maxlength="50"></textarea><br><br> -->
+
+        Upload a file : <input type="file" name="fil"><br><br>
+
+        Set a color : <input type="color" name="colour"><br><br>
+        
+        <!-- <label for="">Langauges known : </label><br><br>
+        <input type="checkbox" name="eng">English<br>
+        <input type="checkbox" name="mal">Malayalam<br>
+        <input type="checkbox" name="hindi">Hindi<br>
+        <input type="checkbox" name="tamil">Tamil<br> -->
+
+        <input type="checkbox" name="box">Agree terms and conditions <br><br>
+
+        <input type="submit">
+        <input type="reset">
+        
+        <button type="button">Proceed</button> 
+       
+        
+        </div>
+        
+    </form><br>
+   
+    
+
+</body>
+</html>

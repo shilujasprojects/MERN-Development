@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Audio and Video</title>
+    <link rel="shortcut icon" type="image/jpg" href="images/icon.jpg" />
+    <style type="text/css">
+        audio{
+           border: 2px solid maroon; 
+           border-radius: 22px; 
+           
+        }
+
+        video{
+            border: 2px solid maroon; 
+            border-radius: 22px;
+            width: 250px; 
+            height:150px;
+            object-fit: cover;
+        }
+
+        body{
+            background-color:blanchedalmond;
+        }
+
+        div{
+            line-height : 1.5;
+            word-spacing: 2px;
+        }
+
+
+    </style>
+  </head>
+  <body>
+    <h1 style="text-align: center; color: maroon; text-shadow: 3px 3px pink;" >Audio and Video Tags</h1>
+    <h3>Audio</h3>
+    <ul>
+      <li>
+        The "audio" tag is used to embed sound content in a document, such as
+        music or other audio streams.
+      </li><br>
+
+      <li>
+        The "audio" tag contains one or more "source" tags with different audio
+        sources. The browser will choose the first source it supports.
+      </li><br>
+      <div>
+      <li>Attributes :</li>
+      <ul type="circle">
+        <li>
+          autoplay : Specifies that the audio will start playing as soon as it
+          is ready
+        </li>
+        <li>
+          controls : Specifies that audio controls should be displayed (such as
+          a play/pause button etc)
+        </li>
+        <li>muted : Specifies that the audio output should be muted</li>
+        <li>
+          loop : Specifies that the audio will start over again, every time it
+          is finished
+        </li>
+        </ul>
+        </div><br>
+        <li>For Example : </li><br>
+      <div>
+      <p>Audio with controls</p>
+        <audio controls>
+            
+            <source src="media/Mozhikalum.mp3" type="audio/mp3">
+        </audio><br>
+        <p>Autoplay with controls</p>
+        <audio controls autoplay>
+            
+            <source src="media/haule.mp3" type="audio/mp3">
+        </audio>
+         <p>Loop with controls</p>
+        <audio controls loop>
+           
+            <source src="media/tum he.mp3" type="audio/mp3">
+        </audio>
+        </div>
+      </ul>
+    
+    <hr />
+    <h3>Video</h3>
+    <ul>
+      <li>
+        The "video" tag is used to embed video content in a document, such as a
+        movie clip or other video streams.
+      </li><br>
+      <li>
+        The "video" tag contains one or more "source" tags with different video
+        sources. The browser will choose the first source it supports.
+      </li><br>
+      <div>
+      <li>Attibutes :</li>
+
+      <ul type="circle">
+        <li>
+          autoplay : Specifies that the video will start playing as soon as it
+          is ready
+        </li>
+        <li>
+          controls : Specifies that video controls should be displayed (such as
+          a play/pause button etc).
+        </li>
+        <li>
+          muted : Specifies that the audio output of the video should be muted
+        </li>
+        <li>width : Sets the width of the video player</li>
+        <li>height : Sets the height of the video player</li>
+        <li>
+          loop : Specifies that the video will start over again, every time it
+          is finished
+        </li>
+        </div><br>
+        <li>For Example : </li><br>
+      
+      <p>Video with controls</p>
+        <video controls>
+            
+            <source src="media/video1.mp4" type="video/mp4">
+        </video><br>
+        <p>Autoplay with controls</p>
+        <video controls autoplay>
+            
+            <source src="media/video1.mp4" type="video/mp4">
+        </video>
+         <p>Loop with controls</p>
+        <video controls loop>
+           
+            <source src="media/video1.mp4" type="video/mp4">
+        </video>
+       
+      </ul>
+    </ul>
+  </body>
+</html>

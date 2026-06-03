@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Collapse</title>
+    <link rel="shortcut icon" type="image/jpg" href="images/icon.jpg" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65"
+      crossorigin="anonymous"
+    />
+</head>
+<body>
+    <div class="container mt-3">
+        <h3 align="center">Collapse with Bootstrap</h3><br>
+        <h5>Simple Collapsible : </h5><br>
+
+        <p>Click on the button to toggle between showing and hiding content.</p>
+        <p>Creating a simple collapsible element with Bootstrap involves using specific data attributes to link a trigger element (like a button or link) to a target content area.</p>
+        <button type="button" class="btn btn-success" data-bs-toggle="collapse" data-bs-target="#demo">Know More
+
+        </button>
+
+        <!-- <div id="demo" class="collapse"> to giv dedault a spacing --> 
+           <div id="demo" class="collapse mt-4">
+            <!-- <div id="demo" class="collapse mt-4"> to give colalpse text with marign top as 3 -->
+            <h4>Expalnation : </h4>
+            <p>Trigger Element :</p>
+            <ul>
+                <li>The <mark>button</mark> element acts as the trigger.</li>
+                <li><mark>data-bs-toggle="collapse"</mark>: This attribute tells Bootstrap that this element should toggle a collapsible component.</li>
+                <li><mark>data-bs-target="#collapseExample"</mark>: This attribute links the button to the collapsible content. The value <mark>"#collapseExample"</mark> should match the <mark>id</mark> of the content area you want to collapse.</li>
+                <li><mark>aria-expanded="false"</mark> and <mark>aria-controls="collapseExample"</mark>: These are accessibility attributes that provide information to assistive technologies. <mark> aria-expanded</mark> indicates the current state (false for collapsed, true for expanded), and <mark>aria-controls</mark> specifies the ID of the element it controls.</li>
+            </ul><br>
+            <p>Collapsible Content Area :</p>
+            <ul>
+                <li>The <mark>div</mark> with <mark>id="collapseExample"</mark> is the content that will be shown or hidden.</li>
+                <li><mark>class="collapse"</mark> : This class is essential for the Bootstrap collapse functionality. It initially hides the content.</li>
+                <li><mark>class="mt-3"</mark> : This is a Bootstrap margin utility class for spacing.</li>
+                <li><mark>class="card card-body"</mark> : These classes are used to style the content area within a card-like appearance.</li>
+            </ul>
+        </div>
+    </div>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4"
+      crossorigin="anonymous"
+    ></script>
+</body>
+</html>

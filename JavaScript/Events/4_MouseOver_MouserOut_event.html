@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MouseOver and MouseOut</title>
+</head>
+<body>
+    <div onmouseOver="mOver(this)" onmouseOut="mOut(this)" 
+        style="background-color: rgb(40, 243, 175); width: 120px; height: 40px; padding: 50px;" >
+        Mouse Over Me
+    </div>
+
+    <script>
+        function mOver(text){
+            text.innerHTML = "Thank You.. Welcome again!!!!"
+        }
+
+        function mOut(text){
+            text.innerHTML = "Mouse Over Me"
+        }
+    </script>
+    
+</body>
+</html>

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tag Name</title>
+</head>
+<body>
+    <h3>Using TagName : </h3>
+    <p>The tagName property is a read-only string that returns the tag name of a specific element. </p>
+    <p>Finding Html elements by TagName</p>
+    <p>This example demostartes the <b>getElementsByTagName</b> method.</p>
+    <p>The tagName property is a read-only string that returns the tag name of a specific element.  </p>
+    <p id="demo"></p>
+
+    <script>
+
+        const element = document.getElementsByTagName("p");
+
+        document.getElementById("demo").innerHTML = '<br><br>The text in the last paragraph (index 3 ) is : '+element[3].innerHTML;
+
+    </script>
+    
+</body>
+</html>

@@ -1,0 +1,19 @@
+
+---------------------Installation of Node.js -----------------------
+
+www.nodejs.org --> (select recommended version) --> Install -->set Enviornment variable
+code . (open project into vs code) 
+Initialize node js(command -- npm init)--> click enter
+
+open project
+------------
+package.json -- all packages are available for here
+
+Create new file
+---------------
+project(right click)--new file(script.js)
+
+Run 
+----
+open terminal
+enter command(node filename)-->enter

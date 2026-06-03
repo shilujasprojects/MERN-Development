@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>External CSS</title>
+    <link rel="shortcut icon" type="image/jpg" href="images/icon.jpg">
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+    <h1 class="heading" id="head1">Font Properties</h1>
+    <p>CSS offers various font properties to control the appearance of text on a webpage. These properties can be set individually or using the font shorthand property.</p>
+    <div class="second">
+    <h2 class="heading">Individual Font Properties:</h2>
+    <ul type="dotted">
+        <li>font-family: Specifies a prioritized list of one or more font family names and/or generic family names (like serif, sans-serif, monospace)</li>
+        <li>font-size: Sets the size of the text. Values can be absolute keywords (e.g., medium, large), relative keywords (e.g., smaller, larger), length units (e.g., px, em, rem), or percentages.</li>
+        <li>font-style: Specifies the font style. Values include normal, italic, and oblique.</li>
+        <li>font-weight: Determines the thickness or boldness of the text. Values can be keywords (e.g., normal, bold, bolder, lighter) or numeric values from 100 to 900.</li>
+        <li>font-variant: Controls whether text is displayed in a small-caps font. Values are normal and small-caps</li>
+        <li>font-stretch: Adjusts the normal width of a font. Values include normal, condensed, expanded, and numerical percentages.</li>
+        <li>line-height: Sets the height of each line of text. Values can be a number, a length unit, or a percentage.</li>
+    </ul><br>
+    </div>
+    <hr>
+    <div class="third">
+    <h3 class="heading">Shorthand font Property : </h3>
+        <p>The font shorthand property allows setting multiple font properties in a single declaration. The order of values is specific: font-style, font-variant, font-weight, font-stretch, font-size/line-height, and font-family. font-size and font-family are mandatory.</p>
+        <p id="third-one">For Example; 
+            body {
+                font: italic small-caps bold 1.2em/1.6 "Times New Roman", serif;
+            }
+        </p>
+    </div>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Opacity Property</title>
+    <link rel="shortcut icon" type="image/jpg" href="images/icon.jpg">
+    <style type="text/css">
+        body{
+            word-spacing: 2px;
+            line-height: 1.5;
+            background-image: url('images/pic1.jpg');
+            background-size: cover;
+        }
+        h1{
+            opacity: 0.6;
+        }
+        .transbox{
+            background-color: whitesmoke;
+            margin: 5%;
+            padding: 3%;
+            background-size: cover;
+            border: 2px solid maroon;
+            opacity:0.7;  /* Ranges from 0.1 to 0.9 */
+            font-size: 18px;
+            font-weight: 500;
+            
+        }
+    </style>
+</head>
+<body>
+    <h1 align="left">Opacity</h1>
+    <p>The "opacity" CSS property controls the transparency level of an element. It determines the degree to which content behind an element is hidden.</p>
+    
+    <p>The opacity property accepts a numerical value between 0 and 1. </p>
+    <ul>
+        <li>0: Makes the element completely transparent (invisible).</li>
+        <li>1: Makes the element fully opaque (default, fully visible).</li>
+        <li>Values between 0 and 1 (e.g., 0.5) create a semi-transparent effect.</li>
+    </ul>
+    <p>For Example : img {
+  opacity: 0.5;
+}</p>
+<div class="transbox">
+<h3>Usage:</h3>
+<ul>
+    <li>General Transparency: Apply <mark>opacity</mark> directly to any HTML element to control its overall transparency, including its content (text, images, etc.).</li>
+    <li>Hover Effects: Combine <mark>opacity</mark> with the <mark>:hover</mark> pseudo-class to create interactive transparency changes on mouse-over.</li>
+    <li>Background Transparency (with limitations): While <mark>opacity</mark> can make an element's background transparent, it also applies that transparency to all child elements. If you only want a transparent background and opaque content, use `<mark>background-color</mark> with an <mark>rgba()</mark> value (e.g., <mark>background-color: rgba(255, 0, 0, 0.5);</mark>).</li>
+<li>Layering and Depth: Use varying opacity values on overlapping elements to create visual depth and layering effects.</li>
+</ul>
+</div>
+</body>
+</html>
